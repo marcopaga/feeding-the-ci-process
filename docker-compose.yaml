@@ -1,8 +1,6 @@
-version: "3.9"
-   
 services:
   redis:
-    image: redis
+    image: redis:8.2-alpine
     ports:
       - "6379"
 
